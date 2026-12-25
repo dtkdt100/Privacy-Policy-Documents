@@ -1,8 +1,8 @@
-# Privacy Policy for History Guesser
+# Privacy Policy for When & Where
 
 Effective 24 December 2026
 
-History Guesser ("the app", listed in the stores as HistoryGuesser) is a free game made by Dolev Franco. This page explains what the app sends, why, and how to delete it. The app has no ads and no in-app purchases, doesn't ask for an email address or password, and doesn't track you across other companies' apps or websites.
+When & Where ("the app", listed as When & Where - GeoGuessr Game in English and מתי ואיפה - משחק היסטוריה in Hebrew) is a free game made by Dolev Franco. This page explains what the app sends, why, and how to delete it. The app has no ads and no in-app purchases, doesn't ask for an email address or password, and doesn't track you across other companies' apps or websites.
 
 ## What the game server stores
 
